@@ -1,0 +1,1 @@
+Samples of how to use this library can be found here [https://github.com/PatrickMcvay/UWPModbusSampleApp](https://github.com/PatrickMcvay/UWPModbusSampleApp). You can also look here [https://github.com/NModbus4/NModbus4](https://github.com/NModbus4/NModbus4) for more details. I tried to keep the syntax the same as NModbus.
